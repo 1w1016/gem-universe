@@ -1,0 +1,11 @@
+{
+  "name": "gem-universe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "邓紫棋作品档案馆与本地音乐播放器",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check app.js && node --check data/songs.js && node --check server.js",
+    "test:browser": "node tests/browser-smoke.js"
+  }
+}

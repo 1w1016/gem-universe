@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0b10">
+  <meta name="description" content="邓紫棋作品档案馆：个人简介、录音室专辑、单曲索引，以及支持本地音频与歌词的播放器。">
+  <title>G.E.M. 声音宇宙 · 邓紫棋作品档案馆</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="aurora aurora-a" aria-hidden="true"></div>
+  <div class="aurora aurora-b" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="返回首页">
+      <span class="brand-mark">G.E.M.</span>
+      <span class="brand-cn">声音宇宙</span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#about">关于</a>
+      <a href="#albums">专辑</a>
+      <a href="#library">曲库</a>
+      <button class="nav-action" id="import-audio-trigger" type="button">导入音频</button>
+    </nav>
+    <button class="mobile-menu" id="mobile-menu" type="button" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> SINGER · SONGWRITER · PRODUCER</p>
+        <h1 id="hero-title">
+          <span class="hero-name">G.E.M.</span>
+          <span class="hero-line">声音，是她的宇宙。</span>
+        </h1>
+        <p class="hero-intro">从香港红馆到世界舞台，邓紫棋用创作记录成长，也用极具辨识度的声音连接无数听众。这里收录她的音乐轨迹，也为你保留一个属于自己的播放空间。</p>
+        <div class="hero-actions">
+          <button class="button button-primary" id="hero-play" type="button">
+            <span class="button-icon">▶</span>
+            从这里开始
+          </button>
+          <a class="button button-ghost" href="#library">浏览全部曲目 <span>↘</span></a>
+        </div>
+        <div class="hero-stats" aria-label="音乐档案摘要">
+          <div><strong id="song-total">80+</strong><span>收录曲目</span></div>
+          <div><strong>6</strong><span>录音室专辑</span></div>
+          <div><strong>2008</strong><span>正式出道</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="音乐艺术视觉">
+        <div class="orbit orbit-outer" aria-hidden="true">
+          <span>MUSIC IS MY UNIVERSE · MAKE IT YOURS · </span>
+        </div>
+        <div class="orbit orbit-inner" aria-hidden="true"></div>
+        <div class="hero-disc">
+          <div class="disc-rings"></div>
+          <div class="disc-label">
+            <span>G.E.M.</span>
+            <small>声音宇宙</small>
+          </div>
+        </div>
+        <div class="floating-card card-a">
+          <span class="mini-art mini-art-red"></span>
+          <span><b>GLORIA</b><small>I AM GLORIA</small></span>
+        </div>
+        <div class="floating-card card-b">
+          <span class="mini-art mini-art-blue"></span>
+          <span><b>CITY ZOO</b><small>摩天动物园</small></span>
+        </div>
+        <p class="hero-vertical">SINCE 2008 · HONG KONG</p>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="向下浏览"><span></span>SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="about section-shell" id="about" aria-labelledby="about-title">
+      <div class="section-index">01 / PROFILE</div>
+      <div class="about-grid">
+        <div class="portrait-frame">
+          <div class="portrait-glow"></div>
+          <div class="portrait-initials">G<span>E</span>M</div>
+          <div class="portrait-caption">
+            <span>GLORIA TANG</span>
+            <span>邓紫棋</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="eyebrow">WHO IS G.E.M.?</p>
+          <h2 id="about-title">把经历写成歌，<br>再把歌交给世界。</h2>
+          <p class="lead">邓紫棋（G.E.M.），1991 年 8 月 16 日出生于上海，成长于香港。她集创作歌手、词曲作者与制作人于一身，以宽广音域、强烈的舞台表达和持续的自我书写建立起鲜明的个人风格。</p>
+          <p>2008 年，她以 EP《G.E.M.》正式出道；2010 年代，凭借《泡沫》《光年之外》《多远都要在一起》等作品获得更广泛的华语乐坛关注。她的创作横跨流行、摇滚、R&B 与电子元素，既描绘亲密关系，也讨论自我、信念与时代。</p>
+          <div class="profile-facts">
+            <div>
+              <span>出生</span>
+              <strong>1991.08.16</strong>
+            </div>
+            <div>
+              <span>身份</span>
+              <strong>歌手 / 创作者</strong>
+            </div>
+            <div>
+              <span>语言</span>
+              <strong>粤语 · 国语 · 英语</strong>
+            </div>
+            <div>
+              <span>创作关键词</span>
+              <strong>成长 · 爱 · 自由</strong>
+            </div>
+          </div>
+          <blockquote>
+            <span>“</span>
+            音乐不只是被听见，它也可以成为一面镜子。
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="eras section-shell" id="albums" aria-labelledby="albums-title">
+      <div class="section-heading">
+        <div>
+          <div class="section-index">02 / DISCOGRAPHY</div>
+          <h2 id="albums-title">声音的轨迹</h2>
+        </div>
+        <p>从少女的梦境到宏大的自我寓言，<br>六张录音室专辑串起不同阶段的她。</p>
+      </div>
+      <div class="album-rail" id="album-rail"></div>
+    </section>
+
+    <section class="library section-shell" id="library" aria-labelledby="library-title">
+      <div class="section-heading library-heading">
+        <div>
+          <div class="section-index">03 / THE LIBRARY</div>
+          <h2 id="library-title">全部曲目</h2>
+        </div>
+        <div class="library-tools">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" placeholder="搜索歌曲、专辑或关键词" autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <button class="button button-small" id="add-song-trigger" type="button">＋ 添加曲目</button>
+          <button class="button button-small button-quiet" id="shuffle-all" type="button">随机播放</button>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="filter-bar" aria-label="曲目筛选">
+        <div class="filter-group" id="type-filters"></div>
+        <div class="filter-divider"></div>
+        <div class="filter-group" id="era-filters"></div>
+      </div>
+
+      <div class="library-summary">
+        <p><span id="result-count">0</span> 首曲目 <span class="summary-dot">·</span> <span id="result-context">完整档案</span></p>
+        <div class="view-switch" role="group" aria-label="视图切换">
+          <button class="active" data-view="list" type="button" aria-label="列表视图">☰</button>
+          <button data-view="grid" type="button" aria-label="网格视图">▦</button>
+        </div>
+      </div>
+
+      <div class="track-list" id="track-list" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-orbit"></div>
+        <h3>没有找到这首歌</h3>
+        <p>换一个关键词，或把它添加进你的曲库。</p>
+        <button class="button button-small" id="empty-add" type="button">添加曲目</button>
+      </div>
+
+      <aside class="rights-note">
+        <div class="rights-icon">©</div>
+        <div>
+          <strong>关于歌词与音频</strong>
+          <p>本站不内置或分发未经授权的歌词与商业录音。你可以导入自己拥有使用权的本地音频、LRC 或文本歌词；文件仅保存在当前浏览器中，不会上传到服务器。</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <div class="footer-brand">G.E.M.<span>声音宇宙</span></div>
+    <p>为音乐爱好者制作的非官方作品索引。<br>歌手姓名及作品版权归相关权利人所有。</p>
+    <div class="footer-links">
+      <button id="export-library" type="button">导出我的歌词</button>
+      <button id="clear-data" type="button">清除本地数据</button>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <div class="player-dock" id="player-dock" aria-label="音乐播放器">
+    <div class="player-progress-wrap">
+      <div class="player-progress" id="player-progress" role="slider" tabindex="0" aria-label="播放进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span id="player-progress-fill"></span>
+      </div>
+    </div>
+    <div class="now-playing">
+      <div class="now-art" id="now-art"><span>G</span></div>
+      <div class="now-meta">
+        <strong id="now-title">选择一首歌</strong>
+        <span id="now-album">本地音乐播放器</span>
+      </div>
+      <button class="icon-button heart-button" id="favorite-current" type="button" aria-label="收藏当前歌曲">♡</button>
+    </div>
+    <div class="player-controls">
+      <div class="transport">
+        <button class="icon-button" id="shuffle-button" type="button" aria-label="随机播放">⤨</button>
+        <button class="icon-button" id="prev-button" type="button" aria-label="上一首">◀</button>
+        <button class="play-button" id="play-button" type="button" aria-label="播放">
+          <span class="play-symbol"></span>
+        </button>
+        <button class="icon-button" id="next-button" type="button" aria-label="下一首">▶</button>
+        <button class="icon-button repeat-button" id="repeat-button" type="button" aria-label="循环播放">↻</button>
+      </div>
+      <div class="time-row">
+        <span id="current-time">0:00</span>
+        <span>/</span>
+        <span id="duration-time">0:00</span>
+      </div>
+    </div>
+    <div class="player-extras">
+      <button class="lyric-button" id="open-lyrics" type="button"><span>词</span> 歌词</button>
+      <div class="volume-control">
+        <button class="icon-button" id="mute-button" type="button" aria-label="静音">◖</button>
+        <input id="volume-input" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="音量">
+      </div>
+      <button class="upload-track-button" id="attach-current" type="button" title="为当前歌曲导入音频">↑ 绑定音频</button>
+    </div>
+    <audio id="audio-element" preload="metadata"></audio>
+  </div>
+
+  <input id="audio-input" type="file" accept="audio/*" multiple hidden>
+  <input id="lyric-file-input" type="file" accept=".lrc,.txt,text/plain" hidden>
+
+  <aside class="lyric-drawer" id="lyric-drawer" aria-hidden="true" aria-labelledby="lyric-title">
+    <div class="drawer-backdrop" data-close-lyrics></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <span class="drawer-kicker">LYRICS / 歌词</span>
+          <h2 id="lyric-title">一首歌，一段心事</h2>
+          <p id="lyric-subtitle">选择曲目后查看歌词</p>
+        </div>
+        <button class="drawer-close" type="button" data-close-lyrics aria-label="关闭歌词">×</button>
+      </div>
+      <div class="lyric-toolbar">
+        <button class="button button-small" id="import-lyrics" type="button">导入 LRC / TXT</button>
+        <button class="button button-small button-quiet" id="edit-lyrics" type="button">编辑</button>
+        <button class="text-button" id="open-track-audio" type="button">为此曲导入音频</button>
+      </div>
+      <div class="lyrics-stage" id="lyrics-stage">
+        <div class="lyrics-empty" id="lyrics-empty">
+          <span class="lyrics-glyph">词</span>
+          <h3>这里还没有歌词</h3>
+          <p>导入你拥有使用权的 LRC 或文本文件。带时间标签的 LRC 会跟随播放进度自动高亮。</p>
+        </div>
+        <div class="lyrics-lines" id="lyrics-lines"></div>
+      </div>
+      <div class="lyric-editor" id="lyric-editor" hidden>
+        <textarea id="lyric-textarea" spellcheck="false" placeholder="粘贴歌词文本，或使用 LRC 格式：[00:12.00]第一句歌词"></textarea>
+        <div class="editor-actions">
+          <button class="button button-small button-quiet" id="cancel-edit" type="button">取消</button>
+          <button class="button button-small" id="save-lyrics" type="button">保存到本地</button>
+        </div>
+      </div>
+      <p class="drawer-footnote">歌词仅供个人学习与欣赏，请勿公开传播未经授权的内容。</p>
+    </div>
+  </aside>
+
+  <dialog class="modal" id="song-modal">
+    <form method="dialog" id="song-form">
+      <div class="modal-head">
+        <div>
+          <span class="drawer-kicker">ADD TO LIBRARY</span>
+          <h2>添加一首曲目</h2>
+        </div>
+        <button class="drawer-close" value="cancel" aria-label="关闭">×</button>
+      </div>
+      <label>歌曲名称<input name="title" required maxlength="80" placeholder="例如：光年之外"></label>
+      <div class="form-row">
+        <label>年份<input name="year" type="number" min="2008" max="2100" value="2026"></label>
+        <label>收录类型
+          <select name="type">
+            <option>单曲</option>
+            <option>录音室专辑</option>
+            <option>EP</option>
+            <option>影视 / 合作</option>
+            <option>现场 / 改编</option>
+          </select>
+        </label>
+      </div>
+      <label>专辑或出处<input name="album" maxlength="80" placeholder="可留空"></label>
+      <label>关键词<input name="mood" maxlength="60" placeholder="例如：流行, 思念, 电影"></label>
+      <p class="form-note">添加后仅保存在当前浏览器。你也可以直接编辑 <code>data/songs.js</code> 扩充站点默认曲库。</p>
+      <div class="editor-actions">
+        <button class="button button-small button-quiet" value="cancel">取消</button>
+        <button class="button button-small" id="save-song" value="default">加入曲库</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/songs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
