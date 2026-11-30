@@ -14,12 +14,12 @@ node server.js
 
 ## 发布到 GitHub Pages
 
-仓库已包含 `.github/workflows/pages.yml`。将项目推送到 GitHub 的 `main` 分支后，在仓库 **Settings → Pages → Build and deployment** 中选择 **GitHub Actions**。之后每次推送都会自动部署。
+项目已配置为从 `main` 分支根目录自动构建 GitHub Pages。每次推送到 `main` 后，GitHub 会自动更新网站。
 
-以用户名 `YOUR_NAME`、仓库名 `gem-universe` 为例，发布地址为：
+在线地址：
 
 ```text
-https://YOUR_NAME.github.io/gem-universe/
+https://1w1016.github.io/gem-universe/
 ```
 
 ## 使用方式
